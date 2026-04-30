@@ -1,2 +1,2 @@
 # modaI
-finalizar o sistema Moda
+Finalizar o sistema Moda, corrigir erros
